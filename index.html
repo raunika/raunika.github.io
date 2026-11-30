@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raunika Anand</title>
+    <style>
+        body {
+            margin: 0;
+            background: #faf9f6;
+            color: #252525;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 100px auto;
+            padding: 0 24px;
+        }
+
+        .intro {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .intro-text {
+            flex: 1;
+        }
+
+        .intro h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .momo {
+            flex: 1;
+        }
+
+        .momo img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .jpl {
+            margin-top: 70px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .jpl img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 50px auto;
+            }
+
+            .intro {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 30px;
+            }
+
+            .intro h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+
+        <section class="intro">
+            <div class="intro-text">
+                <h1>Hi, I'm Raunika.</h1>
+
+                <p>
+                    I'm a robotics engineer interested in controls,
+                    intelligent systems, and building robots that
+                    interact with the physical world.
+                </p>
+
+                <p>
+                    Currently exploring robotics at the University
+                    of Michigan.
+                </p>
+            </div>
+
+            <div class="momo">
+                <img src="momo.gif" alt="Momo robot CAD animation">
+            </div>
+        </section>
+
+        <section class="jpl">
+            <img src="jpl.jpg" alt="A photo from my time at JPL">
+
+            <p>
+                A little moment from my time at
+                NASA's Jet Propulsion Laboratory.
+            </p>
+        </section>
+
+    </main>
+</body>
+</html>
